@@ -1,0 +1,19 @@
+{
+  "name": "СПб Дневник Expressive",
+  "short_name": "СПб Дневник",
+  "description": "Информативный электронный дневник ученика Санкт-Петербурга в стиле Material 3 Expressive",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141118",
+  "theme_color": "#141118",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
